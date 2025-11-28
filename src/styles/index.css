@@ -9,3 +9,53 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.traffic-light-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.traffic-light {
+  background: black;
+  width: 100px;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.light {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  opacity: 0.3;
+  cursor: pointer;
+}
+
+.red {
+  background: red;
+}
+
+.yellow {
+  background: yellow;
+}
+
+.green {
+  background: green;
+}
+
+.purple {
+  background: purple;
+}
+
+.active {
+  opacity: 1;
+  box-shadow: 0 0 20px 5px white;
+}
+
+button {
+    margin-bottom: 20px;
+}
